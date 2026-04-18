@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Data and pretrained weights
+MCPNet/data/
+pretrained/*.pth
+pretrained/*.pt
+pretrained/*.ckpt
+
+# Experiment outputs
+MCPNet/logs/
+MCPNet/pkl/
+MCPNet/*_tmp/
+*.log
+events.out.tfevents.*
